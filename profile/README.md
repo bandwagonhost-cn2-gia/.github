@@ -59,7 +59,7 @@ bash bwg-speedtest.sh
 
 延迟只能说明快慢，说明不了走的是哪条线。要看路由：数据经过的地址里有 `59.43` 开头的，是电信 CN2；有 `202.97` 开头的，是电信普通的 163 骨干网。
 
-<img src="images/route-compare.png" alt="CN2 GIA 和普通线路的路径对比示意图" width="100%">
+<img src="images/route-compare.svg" alt="CN2 GIA 和普通线路的路径对比示意图" width="100%">
 
 *示意图：同样从国内到洛杉矶，CN2 GIA 全程走 59.43 开头的 CN2 骨干网；普通线路走 202.97 开头的 163 骨干网或其他运营商的国际出口。*
 
@@ -112,7 +112,7 @@ ping 8 次：0% 丢包，平均 138.8 ms
 
 </details>
 
-<img src="images/how-to-read-trace.png" alt="怎么读路由跟踪结果" width="100%">
+<img src="images/how-to-read-trace.svg" alt="怎么读路由跟踪结果" width="100%">
 
 *图：读路由结果只看两件事。中间有没有 59.43 开头的地址，以及有没有 202.97 开头的地址。*
 

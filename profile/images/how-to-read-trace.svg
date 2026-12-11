@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 404" width="800" height="404" role="img" aria-label="路由跟踪结果怎么读（到 DC6 测试地址的真实结果）" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect x="0" y="0" width="800" height="404" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#1f2328">路由跟踪结果怎么读（到 DC6 测试地址的真实结果）</text>
+<rect x="24" y="62" width="752" height="228" rx="10" fill="#0d1117"/>
+<text x="72" y="93" font-size="14" text-anchor="end" fill="#8b949e">跳数</text>
+<text x="106" y="93" font-size="14" fill="#8b949e">地址</text>
+<text x="324" y="93" font-size="14" text-anchor="end" fill="#8b949e">丢包</text>
+<text x="424" y="93" font-size="14" text-anchor="end" fill="#8b949e">平均延迟</text>
+<text x="72" y="119" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#8b949e">1-8</text>
+<text x="106" y="119" font-size="14" fill="#8b949e">本地机房和出口网络</text>
+<text x="72" y="144" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">9</text>
+<rect x="100" y="129" width="97" height="21" rx="4" fill="#1a7f37"/>
+<text x="106" y="144" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#ffffff">59.43.84.x</text>
+<text x="324" y="144" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">0.0%</text>
+<text x="424" y="144" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">13.3 ms</text>
+<text x="72" y="169" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">10</text>
+<rect x="100" y="154" width="105.5" height="21" rx="4" fill="#1a7f37"/>
+<text x="106" y="169" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#ffffff">59.43.159.x</text>
+<text x="324" y="169" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">0.0%</text>
+<text x="424" y="169" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">11.7 ms</text>
+<text x="72" y="194" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">11</text>
+<rect x="100" y="179" width="97" height="21" rx="4" fill="#1a7f37"/>
+<text x="106" y="194" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#ffffff">59.43.39.x</text>
+<text x="324" y="194" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">50.0%</text>
+<text x="424" y="194" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">21.6 ms</text>
+<text x="72" y="219" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">12</text>
+<rect x="100" y="204" width="105.5" height="21" rx="4" fill="#1a7f37"/>
+<text x="106" y="219" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#ffffff">59.43.184.x</text>
+<text x="324" y="219" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">0.0%</text>
+<text x="424" y="219" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">143.5 ms</text>
+<text x="444" y="219" font-size="14" fill="#8b949e">← 出国，延迟大涨正常</text>
+<text x="72" y="244" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">13</text>
+<text x="106" y="244" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">45.78.0.x</text>
+<text x="324" y="244" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">0.0%</text>
+<text x="424" y="244" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">164.5 ms</text>
+<text x="444" y="244" font-size="14" fill="#8b949e">← 搬瓦工机房网络</text>
+<text x="72" y="269" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">14</text>
+<text x="106" y="269" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">162.244.241.x</text>
+<text x="324" y="269" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">0.0%</text>
+<text x="424" y="269" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#e6edf3">137.4 ms</text>
+<text x="444" y="269" font-size="14" fill="#8b949e">← 到达，看这一行</text>
+<rect x="24" y="302" width="369" height="88" rx="8" fill="#f6f8fa"/>
+<rect x="24" y="302" width="5" height="88" fill="#1a7f37"/>
+<text x="44" y="329" font-size="16" font-weight="700" fill="#1f2328">① 中间全是 59.43</text>
+<text x="44" y="353" font-size="15" fill="#1f2328">说明走的是电信 CN2；全程没有 202.97，</text>
+<text x="44" y="375" font-size="15" fill="#1f2328">就是 CN2 GIA。</text>
+<rect x="407" y="302" width="369" height="88" rx="8" fill="#f6f8fa"/>
+<rect x="407" y="302" width="5" height="88" fill="#9a6700"/>
+<text x="427" y="329" font-size="16" font-weight="700" fill="#1f2328">② 中间某一跳丢包高不用慌</text>
+<text x="427" y="353" font-size="15" fill="#1f2328">有的设备不回应探测。</text>
+<text x="427" y="375" font-size="15" fill="#1f2328">以最后一跳的丢包和延迟为准。</text>
+</svg>
