@@ -1,25 +1,28 @@
 # 搬瓦工CN2 GIA：哪些套餐走CN2 GIA线路、怎么自己验证（附测速脚本）
 
-搬瓦工CN2 GIA 指的是走中国电信 CN2 GIA 线路的套餐：名字里带 **CN2 GIA** 的五个系列（洛杉矶 CN2 GIA-E、香港、东京、大阪、新加坡）才是，名字里只有 KVM PROMO 的是普通线路。是不是真的走 CN2 GIA，不用听别人说，用一条路由跟踪命令看有没有经过 `59.43` 开头的地址就知道，下面有我们测到的真实结果。CN2 GIA 套餐里买的人最多的是 [40G CN2 GIA-E](https://www.bwg-cn88.com/9.html?f=gh-cn2)，$89.99/季。
+**搬瓦工CN2 GIA 指的是走中国电信 CN2 GIA 线路的套餐：名字里带 CN2 GIA 的五个系列才是，只叫 KVM PROMO 的是普通线路。** 这五个系列是洛杉矶 CN2 GIA-E、香港、东京、大阪、新加坡。是不是真的走 CN2 GIA，不用听别人说，用一条路由跟踪命令看有没有经过 `59.43` 开头的地址就知道，下面有我们测到的真实结果。CN2 GIA 套餐里买的人最多的是 [40G CN2 GIA-E](https://www.bwg-cn88.com/9.html?f=gh-cn2)，$89.99/季。
 
 **目录**：[**在售套餐和价格**](#哪些套餐走-cn2-gia在售套餐和价格) · [测速脚本](#先用测速脚本看延迟) · [怎么自己验证](#怎么自己验证是不是-cn2-gia) · [搬瓦工CN2 和 CN2 GIA 的区别](#搬瓦工cn2-和-cn2-gia-有什么区别) · [搬瓦工线路一览](#搬瓦工线路一共有哪几种) · [常见问题](#常见问题)
 
 ## 哪些套餐走 CN2 GIA：在售套餐和价格
 
-看套餐名字就能分清：名字里带 CN2 GIA 的走 CN2 GIA 线路，KVM PROMO 是普通线路。CN2 GIA 的套餐按用途选，三款里挑一款：
+> [!TIP]
+> **拿不准就选性价比优先的 40G CN2 GIA-E：季付 $89.99，三款里每月最省，带宽 2.5G。** 配置优先选 80G CN2 GIA-E（4 GB 内存，月付 $56.99）；延迟优先选 40G 大阪 CN2 GIA（亚洲机房）。
+
+看套餐名字就能分清：名字里带 CN2 GIA 的走 CN2 GIA 线路，KVM PROMO 是普通线路。CN2 GIA 的套餐按最看重的一点选，三款里挑一款：
 
 <!-- 推荐套餐三张卡：由 businesses/bwg/github/cards.py 生成，改内容改 cards.json -->
 <table>
 <thead>
-<tr><th width="400" align="center">同一条线路，想按月付</th><th width="400" align="center">建站给大陆访客看 · 推荐</th><th width="400" align="center">想要亚洲低延迟</th></tr>
+<tr><th width="400" align="center">配置优先</th><th width="400" align="center">⭐ 性价比优先 · 推荐</th><th width="400" align="center">延迟优先</th></tr>
 </thead>
 <tbody>
 <tr><td align="center">80G CN2 GIA-E</td><td align="center"><b>40G CN2 GIA-E</b></td><td align="center">40G 大阪 CN2 GIA</td></tr>
 <tr><td align="center">$56.99&nbsp;/&nbsp;月</td><td align="center"><b>$89.99&nbsp;/&nbsp;季</b></td><td align="center">$49.99&nbsp;/&nbsp;月</td></tr>
-<tr><td align="center">4 GB 内存 · 80 GB 硬盘</td><td align="center">2 GB 内存 · 40 GB 硬盘</td><td align="center">2 GB 内存 · 40 GB 硬盘</td></tr>
-<tr><td align="center">CN2 GIA 线路</td><td align="center">CN2 GIA 线路，晚上也稳</td><td align="center">CN2 GIA 线路，大阪机房</td></tr>
-<tr><td align="center">每月 3000 GB 流量</td><td align="center">每月 2000 GB 流量</td><td align="center">每月 500 GB 流量</td></tr>
-<tr><td align="center"><a href="https://www.bwg-cn88.com/10.html?f=gh-cn2">查看购买页</a></td><td align="center"><a href="https://www.bwg-cn88.com/9.html?f=gh-cn2">查看购买页</a></td><td align="center"><a href="https://www.bwg-cn88.com/44.html?f=gh-cn2">查看购买页</a></td></tr>
+<tr><td align="center">4 GB 内存 · 80 GB 硬盘</td><td align="center"><b>2 GB 内存 · 40 GB 硬盘</b></td><td align="center">2 GB 内存 · 40 GB 硬盘</td></tr>
+<tr><td align="center">CN2 GIA 线路 · 3000 GB/月</td><td align="center"><b>CN2 GIA 线路 · 2000 GB/月</b></td><td align="center">CN2 GIA 线路 · 500 GB/月</td></tr>
+<tr><td align="center">月付 $56.99，不续即停</td><td align="center"><b>晚高峰也稳，可免费换机房</b></td><td align="center">大阪机房，亚洲低延迟</td></tr>
+<tr><td align="center"><a href="https://www.bwg-cn88.com/10.html?f=gh-cn2">查看购买页</a></td><td align="center"><b><a href="https://www.bwg-cn88.com/9.html?f=gh-cn2">👉 查看购买页</a></b></td><td align="center"><a href="https://www.bwg-cn88.com/44.html?f=gh-cn2">查看购买页</a></td></tr>
 </tbody>
 </table>
 
@@ -30,7 +33,7 @@
 
 ## 先用测速脚本看延迟
 
-买之前最想知道的是：从自己的网络到各个机房，延迟和丢包是多少。我们把测速脚本和一份自己跑通过的测试地址清单放在了这个组织的仓库里：
+**买之前先从自己的网络测一遍各机房，延迟和丢包一条命令就能看到。** 我们把测速脚本和一份自己跑通过的测试地址清单放在了这个组织的仓库里：
 
 **[bandwagonhost-speedtest](https://github.com/bandwagonhost-cn2-gia/bandwagonhost-speedtest)**：一条命令把各机房挨个 ping 一遍，按延迟排好序。只用系统自带的 `ping`，不安装任何东西。
 
@@ -57,7 +60,7 @@ bash bwg-speedtest.sh
 
 ## 怎么自己验证是不是 CN2 GIA
 
-延迟只能说明快慢，说明不了走的是哪条线。要看路由：数据经过的地址里有 `59.43` 开头的，是电信 CN2；有 `202.97` 开头的，是电信普通的 163 骨干网。
+**看路由跟踪：经过 `59.43` 开头的地址是电信 CN2，经过 `202.97` 开头的是普通的 163 骨干网。** 延迟只能说明快慢，说明不了走的是哪条线。
 
 <img src="images/route-compare.svg" alt="CN2 GIA 和普通线路的路径对比示意图" width="100%">
 
@@ -143,7 +146,7 @@ CN2 GIA 的机器，回程到电信应该全程是 `59.43`、不出现 `202.97`�
 
 ## 搬瓦工CN2 和 CN2 GIA 有什么区别
 
-大家说的搬瓦工CN2，现在基本就是指 CN2 GIA。CN2 是中国电信的精品网，分两档：
+**大家说的搬瓦工CN2，现在基本就是指 CN2 GIA。** CN2 是中国电信的精品网，分两档：
 
 <table>
 <thead>
@@ -159,7 +162,7 @@ CN2 GIA 的机器，回程到电信应该全程是 `59.43`、不出现 `202.97`�
 
 ## 搬瓦工线路一共有哪几种
 
-搬瓦工线路可以分成三类，价格和适合的人都不一样：
+**搬瓦工线路分三类：普通线路便宜，美国 CN2 GIA 晚高峰稳、流量大，亚洲 CN2 GIA 延迟最低、价格最高。** 价格和适合的人都不一样：
 
 <table>
 <thead>
@@ -190,22 +193,22 @@ CN2 GIA 的机器，回程到电信应该全程是 `59.43`、不出现 `202.97`�
 
 ### 搬瓦工 CN2 GIA 值得多花钱吗？
 
-看你的访客和使用时间。访客主要在大陆、晚上用得多、用的又是电信宽带，CN2 GIA 的差别最明显。只是自己白天练手，普通线路的 KVM PROMO 就够。拿不准就先用测速脚本在晚高峰测一次。要买就看[上面三款](#哪些套餐走-cn2-gia在售套餐和价格)。
+**访客在大陆、晚上用得多、用的又是电信宽带，就值得。** 这种情况 CN2 GIA 的差别最明显。只是自己白天练手，普通线路的 KVM PROMO 就够。拿不准就先用测速脚本在晚高峰测一次。要买就看[上面三款](#哪些套餐走-cn2-gia在售套餐和价格)。
 
 ### 买了 CN2 GIA 套餐，测出来不是 59.43 怎么办？
 
-先确认机器现在在哪个机房：CN2 GIA-E 套餐如果放在普通线路的机房，走的就是普通线路。在 KiwiVM 面板里迁移到 DC6 或 DC9，再测一次。迁移的步骤见 [换机房教程](https://www.bwhguide.com/tutorials/migrate/)。
+**多半是机器放在了普通线路的机房，迁移到 DC6 或 DC9 再测。** CN2 GIA-E 套餐如果放在普通线路的机房，走的就是普通线路。在 KiwiVM 面板里迁移到 DC6 或 DC9，再测一次。迁移的步骤见 [换机房教程](https://www.bwhguide.com/tutorials/migrate/)。
 
 ### 联通、移动用户买 CN2 GIA 有用吗？
 
-CN2 是电信的网络，对电信用户效果最直接。联通、移动用户的回程走哪条线，要以自己测到的路由为准，不同机房不一样。先用测试地址测去程，买了以后再测回程。
+**对电信用户效果最直接；联通、移动要看自己测到的路由。** CN2 是电信的网络。联通、移动用户的回程走哪条线，要以自己测到的路由为准，不同机房不一样。先用测试地址测去程，买了以后再测回程。
 
 ### 测试地址 ping 不通，是机房有问题吗？
 
-不一定。测试地址会更换，有的地址不回应 ping。清单里只放了我们自己跑通过的地址，出现不通的可以到仓库里提出来。
+**不一定。** 测试地址会更换，有的地址不回应 ping。清单里只放了我们自己跑通过的地址，出现不通的可以到仓库里提出来。
 
 ### 延迟一样，为什么还说 CN2 GIA 更好？
 
-平均延迟只是一个数。线路好坏更要看晚高峰的丢包和抖动，这要在晚上 8 点到 11 点测才看得出来。我们上面那次测试两条线延迟几乎相同，就是一个例子：只看一次 ping 分不出线路好坏。
+**线路好坏要看晚高峰的丢包和抖动，平均延迟分不出来。** 丢包和抖动要在晚上 8 点到 11 点测才看得出来。我们上面那次测试两条线延迟几乎相同，就是一个例子：只看一次 ping 分不出线路好坏。
 
 [回到在售套餐和价格](#哪些套餐走-cn2-gia在售套餐和价格)
